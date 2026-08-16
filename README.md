@@ -23,7 +23,7 @@ If you care about Forge, preview apps, or Laravel DX, we’re probably building 
 
 `PHP` · `Laravel` · `Livewire` · `Vue` · `Tailwind` · `Forge` · `GitHub Apps` · `Redis` · `Pest`
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=mehrancodes&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true)](https://github.com/mehrancodes)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mehrancodes&layout=compact&theme=transparent&hide_border=true)](https://github.com/mehrancodes)
+[![GitHub stats](https://github-readme-stats.shion.dev/api?username=mehrancodes&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true)](https://github.com/mehrancodes)
+[![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=mehrancodes&layout=compact&theme=transparent&hide_border=true)](https://github.com/mehrancodes)
 
 <sub>Open to collaboration on Laravel tooling, preview environments, and developer experience.</sub>
