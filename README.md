@@ -1,4 +1,4 @@
-# Hi, I'm Mehran 👋
+# Hi, I'm Mehran
 
 **Senior backend engineer** based in Dubai, working mostly with PHP and Laravel. I build web apps, APIs and third-party integrations, and I maintain open-source tooling for the Laravel ecosystem. I also help independent insurance agencies convert more leads and automate their workflows with Zapier and AgencyZoom.
 
