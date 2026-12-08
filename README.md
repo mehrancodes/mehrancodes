@@ -1,26 +1,31 @@
-# Mehran Rasulian
+# Hi, I'm Mehran 👋
 
-Laravel engineer based in the UAE. I build tools that make **preview environments** feel effortless.
+**Senior backend engineer** based in Dubai, working mostly with PHP and Laravel. I build web apps, APIs and third-party integrations, and I maintain open-source tooling for the Laravel ecosystem. I also help independent insurance agencies convert more leads and automate their workflows with Zapier and AgencyZoom.
 
 ---
 
-### Focus
+### Laravel Harbor
 
-**[Laravel Harbor](https://github.com/mehrancodes/laravel-harbor)** is an open-source CLI that spins up on-demand preview environments on Laravel Forge.
+**[Laravel Harbor](https://github.com/mehrancodes/laravel-harbor)** is a CLI that sets up a dedicated preview site on Laravel Forge for every pull request, with the database, seeders, scheduler and an SSL subdomain already configured, and tears it down when the PR is merged. QA and reviewers get a URL to test the change before it is merged.
 
-If you care about Forge, preview apps, or Laravel DX, we're probably building for the same people.
+⭐ 102 stars · 115k+ Packagist downloads · MIT license · [laravel-harbor.com](https://laravel-harbor.com)
 
-### Building
+### Other packages
 
-| | |
-| :--- | :--- |
-| **[laravel-harbor](https://github.com/mehrancodes/laravel-harbor)** | Open-source CLI for on-demand preview environments on Laravel Forge |
+- [laravel-user-verification](https://github.com/mehrancodes/laravel-user-verification): verify users by email token or SMS code
+- [laravel-discord-notification](https://github.com/mehrancodes/laravel-discord-notification): send messages to Discord channels through webhooks
 
-### Stack
+---
 
-`PHP` · `Laravel` · `Livewire` · `Vue` · `Tailwind` · `Forge` · `GitHub Apps` · `Redis` · `Pest`
+### Tech stack
 
-[![GitHub stats](https://github-readme-stats.shion.dev/api?username=mehrancodes&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true)](https://github.com/mehrancodes)
-[![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=mehrancodes&layout=compact&theme=transparent&hide_border=true)](https://github.com/mehrancodes)
+`PHP 8` · `Laravel` · `Horizon` · `Redis` · `PostgreSQL` · `MySQL` · `Stripe` · `REST APIs` · `OpenAPI` · `Pest / PHPUnit` · `Docker` · `Laravel Forge` · `CI/CD`
 
-<sub>Open to collaboration on Laravel tooling, preview environments, and developer experience.</sub>
+---
+
+### Let's talk
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/mehranrasulian)
+- ✉️ [mehran.rasulian@gmail.com](mailto:mehran.rasulian@gmail.com)
+
+Open to senior PHP/Laravel roles and consulting.
